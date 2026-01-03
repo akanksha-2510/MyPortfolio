@@ -25,15 +25,49 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    
 }
 .right ul{
     display: flex;
     justify-content: center;
+    
 
 }
 .right ul li{
     list-style: none;
     margin: 0 20px;
     font-size: 20px;
+    
+}
+.right ul li a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+main{
+    color: rgb(251, 249, 249);
+}
+.home{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 80px 0px;
+}
+.home > div{
+    width: 30%;
+}
+.purple{
+    color: rgb(125, 51, 194);
+}
+.intro{
+    font-size: 2.5rem;
+    margin-left: 30px;
+    margin-top: 30px;
+   
+}
+.mypic{
+   border: 3px solid white;
+    width: 200px;
+    height: 200px;
+   
     
 }
