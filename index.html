@@ -1,110 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akanksha's Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanksha | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body id="Home">
-    <header>
-        <nav class="navbar">
-<div class="left">
-      <h2>Akanksha's Portfolio</h2>
-</div>
- <div class="right">
+<body>
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+<nav id="navbar">
+<div class="logo">AKANKSHA</div>
 <ul>
-    <li> <a href="#Home">Home</a> </li>
-    <li> <a href="#about">About</a> </li>
-    <li><a href="#Education">Education</a></li>
-    <li> <a href="#skills">Skills</a> </li>
-    <li> <a href="#projects">Projects</a> </li>
-    <li> <a  href="#contact">Contact Me</a> </li>
+<li><a href="#home">Home</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#">Projects</a></li>
+<li><a href="#">Certificates</a></li>
+<li><a href="#">Contact</a></li>
 </ul>
-    </div>
-        </nav>
-    </header>
+</nav>
 
-    <main >
-        <section class="home" id="about">
-            <div class="intro">
-                Hi, My Name is <span class="purple">Akanksha</span>
-                <div>and I am a Passionate </div>
-                <div>Web Developer</div>
-            </div>
-            <div class="img">
-            <div class="mypic">
-                <img src="mypic.jpeg" alt="">
-            </div>
-            </div>
+<section class="hero" id="home">
+<div class="left">
+<h3>Hello 👋 I'm</h3>
+<h1>Akanksha <span>Shelar</span></h1>
+<h2>I am <span id="typing"></span></h2>
+<p>Engineering Student passionate about Full Stack Development, AI and Cyber Security.</p>
 
-        </section>
-
-        <section class="education" id="Education">
-
-        </section>
-       
-  <section class="skills" id="skills">
-    <h2 class="section-title">My Skills</h2>
-
-    <div class="skill-grid">
-      <div class="skill-card">
-        <h3>HTML & CSS</h3>
-        <div class="bar"><span style="width: 95%"></span></div>
-      </div>
-      <div class="skill-card">
-        <h3>JavaScript</h3>
-        <div class="bar"><span style="width: 65%"></span></div>
-      </div>
-      <div class="skill-card">
-        <h3>SQL</h3>
-        <div class="bar"><span style="width: 60%"></span></div>
-      </div>
-      <div class="skill-card">
-        <h3>DSA</h3>
-        <div class="bar"><span style="width: 50%"></span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="projects" id="projects">
-    <h2 class="section-title">Projects</h2>
-
-    <div class="project-grid">
-      <div class="project-card">
-        <div class="project-overlay">
-          <h3>Portfolio Website</h3>
-          <p>Modern responsive design</p>
-          <a href="#">View</a>
-        </div>
-      </div>
-
-      <div class="project-card">
-        <div class="project-overlay">
-          <h3>Spotify Clone</h3>
-          <p>using only HTML5 & CSS3</p>
-          <a  target="_blank" href="https://spotify-clone-opal-alpha-32.vercel.app/">View</a> 
-        </div>
-      </div>
-
-    
+<div class="buttons">
+<a href="#" class="btn">Hire Me</a>
+<a href="#" class="btn outline">Download Resume</a>
+</div>
+</div>
+<div class="right">
+<img src="assets/mypic.jpeg">
+</div>
 </section>
 
-<section class="contact" id="contact">
-    <h2 class="section-title">Contact Me</h2>
+<!--  EDUCATION SECTION  -->
+<section class="education" id="education">
+    <div class="section-title">
+        <span>MY JOURNEY</span>
+        <h2>Education</h2>
+        <p>My academic journey so far.</p>
+    </div>
 
-    <form class="contact-form">
-      <input type="text" placeholder="Your Name" required />
-      <input type="email" placeholder="Your Email" required />
-      <textarea placeholder="Your Message"></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </section>
+    <div class="education-container">
+        <!-- Timeline -->
+        <div class="timeline"></div>
+        <!--  Card 1  -->
+        <div class="education-item">
+            <div class="edu-logo">
+                <img src="assets/preclogo.jpg" alt="College">
+            </div>
+            <div class="education-card">
+                <div class="edu-date">
+                    August 2026 - Present
+                </div>
+                <h3> Pravara Rural Engineering College,Loni</h3>
+                <h4> Bachelor of Engineering </h4>
+                <p>Eletronics & Computer Engineering - 8.90 SGPA 
+                </p>
+            </div>
+        </div>
 
-  <footer class="footer">
-    <p>© 2026 Akanksha Shelar | MERN Stack Developer</p>
-  </footer>
+        <!--  Card 2 -->
 
-    </main>
+        <div class="education-item">
+            <div class="edu-logo">
+                <img src="assets/chateclglogo.jpg" alt="School">
+            </div>
+            <div class="education-card">
+                <div class="edu-date">
+                    August 2020 - March 2022
+                </div>
+                <h3> B.H.Chate English Medium School & Jr.College, Pune</h3>
+                <h4> Higher Secondary (HSC) </h4>
+                <p> PCM - 67.83% </p>
+            </div>
+        </div>
+
+        <!--Card 3-->
+
+        <div class="education-item">
+            <div class="edu-logo">
+                <img src="assets/images/school2-logo.png" alt="School">
+            </div>
+            <div class="education-card">
+                <div class="edu-date">
+                    June 2020 - March 2021
+                </div>
+                <h3>Chhatrapati Vidyalay Vadgaon Rasai </h3>
+                <h4>  Secondary School (SSC)</h4>
+                <p> Maharashtra State Board - 94.40%</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills" id="skills">
+
+    <div class="skills-heading">
+        <span>MY EXPERTISE</span>
+        <h2>Skills</h2>
+        <p>
+            Technologies and tools I use to build modern web applications.
+        </p>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+            <h3>HTML</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+            <h3>CSS</h3>
+        </div>
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+            <h3>JavaScript</h3>
+        </div>
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+            <h3>React</h3>
+        </div>
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js">
+            <h3>Next.js</h3>
+        </div>
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS">
+            <h3>Tailwind CSS</h3>
+        </div>
+
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+            <h3>Node.js</h3>
+        </div>
+
+        <!-- Express -->
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express">
+            <h3>Express.js</h3>
+        </div>
+
+        <!-- MongoDB -->
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+            <h3>MongoDB</h3>
+        </div>
+
+        <!-- Git -->
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+            <h3>Git</h3>
+        </div>
+
+        <!-- GitHub -->
+        <div class="skill-card">
+             <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+            <h3>GitHub</h3>
+        </div>
+
+        <!-- Postman -->
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman">
+            <h3>Postman</h3>
+        </div>
+    </div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
