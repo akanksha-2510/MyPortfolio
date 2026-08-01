@@ -316,7 +316,7 @@ opacity:1;
 
 @media(max-width:992px){
 .contact-container{
-grid-template-columns:340px;
+grid-template-columns:350px;
 }
 }
 

@@ -1,3 +1,20 @@
+/*MOBILE MENU*/
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>{
+menuToggle.classList.toggle("active");
+navLinks.classList.toggle("active");
+});
+/* Close after clicking */
+document.querySelectorAll(".nav-links a").forEach(link=>{
+link.addEventListener("click",()=>{
+menuToggle.classList.remove("active");
+navLinks.classList.remove("active");
+});
+});
+
+
 new Typed("#typing",{
 strings:[
 "Full Stack Developer",
