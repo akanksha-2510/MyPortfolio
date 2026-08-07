@@ -237,7 +237,7 @@ opacity:1;
 }
 .contact-container{
     display:grid;
-    grid-template-columns:1100px;
+    grid-template-columns:1350px;
     gap:60px;
     align-items:center;
 }
