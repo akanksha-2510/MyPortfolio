@@ -55,9 +55,9 @@ https://my-portfolio-delta-seven-16.vercel.app/
 I am a final-year Computer Science Engineering student passionate about building modern web applications and exploring emerging technologies.
 My primary interests include:
 
-Full Stack Development
-MERN Stack
-Artificial Intelligence
-Cyber Security
-Problem Solving
+- Full Stack Development
+- MERN Stack
+- Artificial Intelligence
+- Cyber Security
+- Problem Solving
 I enjoy turning ideas into practical, user-friendly and scalable applications.
